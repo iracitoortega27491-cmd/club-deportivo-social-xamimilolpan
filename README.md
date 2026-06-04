@@ -1,0 +1,8 @@
+[aguapp.html](https://github.com/user-attachments/files/28577261/aguapp.html)
+[app.css](https://github.com/user-attachments/files/28577262/app.css)
+[app6.html](https://github.com/user-attachments/files/28577268/app6.html)
+[app5.html](https://github.com/user-attachments/files/28577267/app5.html)
+[app4.html](https://github.com/user-attachments/files/28577266/app4.html)
+[app3.html](https://github.com/user-attachments/files/28577265/app3.html)
+[app2.html](https://github.com/user-attachments/files/28577264/app2.html)
+[app.js](https://github.com/user-attachments/files/28577263/app.js)
